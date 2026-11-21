@@ -1,0 +1,11 @@
+if __name__ == "__main__":
+    print("Largest:", max(7, 5, 6, 3, 8, 2))
+    print("Smallest:", min(4, 7, 2, 3, 9, 8))
+    print("Length:", len("computer science"))
+    letter = input("Enter a letter: ")
+    print("Letter:", letter)
+    print("Integer:", int("20303"))
+    print("Binary:", bin(304))
+    print("Hexadecimal:", hex(304))
+    print("Euro Unicode code:", ord("€"))
+    print("Absolute value:", abs(-17))
